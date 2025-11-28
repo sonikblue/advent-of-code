@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "description": "Advent of Code - 2024",
   "scripts": {
-    "1": "tsx 1/1.ts",
-    "prepare": "cd .. && husky 2024/.husky"
+    "1": "tsx 1/1.ts"
   },
   "repository": {
     "type": "git",
@@ -17,21 +16,7 @@
   },
   "homepage": "https://github.com/sonikblue/advent-of-code#readme",
   "devDependencies": {
-    "@eslint/js": "^9.16.0",
-    "eslint": "^9.16.0",
-    "eslint-config-prettier": "^9.1.0",
-    "globals": "^15.13.0",
-    "husky": "^9.1.7",
-    "lint-staged": "^15.2.11",
-    "prettier": "3.4.2",
-    "typescript": "^5.7.2",
-    "typescript-eslint": "^8.18.0"
-  },
-  "lint-staged": {
-    "*.{js,mjs,css,md,ts}": [
-      "prettier --write",
-      "eslint --fix"
-    ]
+    "globals": "^15.13.0"
   },
   "dependencies": {
     "tsx": "^4.19.2"
