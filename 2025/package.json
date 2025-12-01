@@ -1,0 +1,30 @@
+{
+  "name": "aoc-2025",
+  "version": "1.0.0",
+  "description": "Advent of Code - 2025",
+  "main": "index.js",
+  "scripts": {
+    "1": "tsx 1/1.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonikblue/advent-of-code.git"
+  },
+  "keywords": [
+    "AoC"
+  ],
+  "author": "sonikblue",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/sonikblue/advent-of-code/issues"
+  },
+  "homepage": "https://github.com/sonikblue/advent-of-code#readme",
+  "dependencies": {
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1"
+  },
+  "type": "module"
+}

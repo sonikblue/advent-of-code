@@ -20,12 +20,13 @@
   },
   "homepage": "https://github.com/sonikblue/advent-of-code#readme",
   "workspaces": [
-    "2024",
     "2019/typescript/1",
     "2019/typescript/2",
     "2019/typescript/3",
     "2019/typescript/4",
-    "2019/typescript/5"
+    "2019/typescript/5",
+    "2024",
+    "2025"
   ],
   "lint-staged": {
     "*.{js,mjs,css,md,ts}": [
